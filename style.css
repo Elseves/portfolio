@@ -359,10 +359,10 @@ font-size: 26px;
 
 .project-list-wrap {
     box-sizing: border-box;
-    width: 100%;
+    width: calc(100% - 30px);
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 15px;
+    padding: 0;
   }
 
  .project-list {
@@ -505,10 +505,10 @@ margin-bottom: 0px;
  
   .site-footer {
     box-sizing: border-box;
-    width: 100%;
+    width: calc(100% - 30px);
     max-width: 1200px;
     margin: 0 auto;
-    padding: 140px 15px 40px;
+    padding: 140px 0 40px;
  
     display: grid;
     grid-template-columns: 170px 170px 170px 210px auto;
@@ -587,7 +587,7 @@ margin-bottom: 0px;
   /* ===== Mobile: 2 columns, education+skills stacked left, contacts+exhibitions stacked right, image spans full width below ===== */
   @media (max-width: 600px) {
     .site-footer {
-      padding: 40px 15px 32px;
+      padding: 40px 0 32px;
       grid-template-columns: 1fr 1fr;
       grid-template-areas:
         "education contacts"
