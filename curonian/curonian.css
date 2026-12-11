@@ -135,6 +135,11 @@ a:hover {
     line-height: 1.4;
 
   }
+
+  .intro-meta__block:last-child {
+    flex: 1;
+    max-width: 560px;
+  }
  
   .intro-meta__value {
     min-height: 1.4em; /* reserves space for the Role text to come */
@@ -370,6 +375,10 @@ a:hover {
  
     .intro-meta__block {
       font-size: 18px;
+    }
+
+    .intro-meta__block:last-child {
+      max-width: none;
     }
 
     .intro-meta__value:empty {

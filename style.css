@@ -244,16 +244,13 @@ overflow: visible;
   transition: opacity 0.3s ease;
 }
 
-.work__card--soon {
+.work__card--tripster {
   cursor: pointer;
 }
 
-.work__card--soon:hover .soon-sticker,
-.work__card--soon:focus-within .soon-sticker,
-.work__card--soon.is-soon .soon-sticker,
-.work__card--soon:hover img.soon-sticker,
-.work__card--soon:focus-within img.soon-sticker,
-.work__card--soon.is-soon img.soon-sticker {
+.workscards .container:has(.work__card--tripster:hover) .soon-sticker,
+.workscards .container:has(.work__card--tripster:focus-within) .soon-sticker,
+.workscards .container:has(.work__card--tripster.is-soon) .soon-sticker {
   opacity: 1;
 }
 
@@ -308,19 +305,16 @@ font-weight: 350;
     transform: none;
   }
 
-  .work__card--soon:hover .soon-sticker,
-  .work__card--soon:focus-within .soon-sticker,
-  .work__card--soon:hover img.soon-sticker,
-  .work__card--soon:focus-within img.soon-sticker {
+  .workscards .container:has(.work__card--tripster:hover) .soon-sticker,
+  .workscards .container:has(.work__card--tripster:focus-within) .soon-sticker {
     opacity: 0;
   }
 
-  .work__card--soon.is-soon {
+  .workscards .container:has(.work__card--tripster.is-soon) .work__card--soon {
     z-index: 2;
   }
 
-  .work__card--soon.is-soon .soon-sticker,
-  .work__card--soon.is-soon img.soon-sticker {
+  .workscards .container:has(.work__card--tripster.is-soon) .soon-sticker {
     opacity: 1;
     pointer-events: auto;
   }

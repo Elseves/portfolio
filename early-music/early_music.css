@@ -96,6 +96,15 @@ img {
   line-height: 1.4;
 }
 
+.intro-meta__block:last-child {
+  flex: 1;
+  max-width: 560px;
+}
+
+.intro-meta__value {
+  min-height: 1.4em;
+}
+
 .media-block {
   margin-bottom: var(--photo-gap);
 }
@@ -187,8 +196,17 @@ img {
     margin-bottom: 25px;
   }
 
+  .intro-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
   .intro-meta__block {
     font-size: 18px;
+  }
+
+  .intro-meta__block:last-child {
+    max-width: none;
   }
 
   :root {

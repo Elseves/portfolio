@@ -60,9 +60,11 @@
         <h2 class="works__title">Early Music Festival</h2>
       </a>
     </div>
-    <div class="work__card work__card--soon" role="button" tabindex="0" aria-label="Local history fest New Holland, coming soon">
+    <div class="work__card work__card--soon">
+      <a href="history_fest/history_fest.html">
         <img src="./images/local history.jpeg" alt="localhistory" class="workcard__img">
         <h2 class="works__title">Local history fest New Holland</h2>
+      </a>
         <img src="./images/soon_01.png" alt="" class="soon-sticker">
     </div>    
     <div class="work__card">
@@ -77,7 +79,7 @@
         <h2 class="works__title">Marakatu playground</h2>
       </a>
     </div>
-    <div class="work__card">
+    <div class="work__card work__card--tripster" role="button" tabindex="0" aria-label="Tripster identity">
       <a href="Tripster/tripster.html">
         <img src="./images/tripster_preview.jpg" alt="tripsteridentity" class="workcard__img">
         <h2 class="works__title">Tripster identity</h2>
@@ -228,9 +230,10 @@ Dieline Participant 2021</p>
   <div class="footer-col footer-col--contacts">
     <h4>Contacts</h4>
     <p>
-      <a href="https://t.me/Frutalina" class="link-underline" target="_blank" >Telegram @Frutalina</a><br>
-      +79216409208<br>
-      hotpashkin@gmail.com
+      <a href="https://www.linkedin.com/in/elsevee/" class="link-underline" target="_blank">Linkedin</a><br>
+      <a href="https://t.me/Frutalina" class="link-underline" target="_blank">Telegram @Frutalina</a><br>
+      hotpashkin@gmail.com<br>
+      +79216409208
     </p>
     <p><a href="https://drive.google.com/file/d/1HV_NtiTkW26C3gdKti2YJZ_0nTo3-UXS/view?usp=sharing" class="link-underline" target="_blank">CV pdf here</a></p>
   </div>
@@ -255,7 +258,7 @@ Dieline Participant 2021</p>
 
 <script>
   (function () {
-    var card = document.querySelector('.work__card--soon');
+    var card = document.querySelector('.work__card--tripster');
     var mobile = window.matchMedia('(max-width: 900px)');
     if (!card) return;
 
